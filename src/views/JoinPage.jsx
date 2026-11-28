@@ -47,7 +47,8 @@ export default function JoinPage() {
         lang,
       });
       setEmailStatus(result.sent ? 'sent' : 'not_configured');
-    } catch {
+    } catch (err) {
+      console.error('Welcome email failed:', err);
       setEmailStatus('error');
     } finally {
       setSubmitting(false);

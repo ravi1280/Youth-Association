@@ -42,7 +42,9 @@ export async function sendWelcomeEmail({
       template_id: templateId,
       user_id: publicKey,
       template_params: {
+        name: fullName,
         to_name: fullName,
+        email,
         to_email: email,
         user_email: email,
         phone,
